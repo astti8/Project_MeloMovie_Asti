@@ -1,6 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 import '../l10n/strings.dart';
-import 'auth_screens.dart';
+import 'auth_screen.dart';
 
 class WelcomeScreen extends StatelessWidget {
   const WelcomeScreen({super.key});
