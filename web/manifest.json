@@ -1,11 +1,11 @@
 {
-    "name": "melomovie",
-    "short_name": "melomovie",
+    "name": "MeloMovie",
+    "short_name": "MeloMovie",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#0175C2",
-    "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
+    "background_color": "#14111C",
+    "theme_color": "#FFB020",
+    "description": "Nonton film & drama favoritmu kapan saja.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
